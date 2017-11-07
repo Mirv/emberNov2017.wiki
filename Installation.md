@@ -18,6 +18,7 @@
 * Video walk thru of installing & tweaking live changes - [Link](https://thejsguy.com/2016/01/12/running-ember-cli-on-cloud-9-ide.html) - trouble shooting tips at end
 * Karma / PhantonJS on cloud9 - [Link](http://karma-runner.github.io/0.13/plus/cloud9.html)
 * Watch man install - [Link](https://codeyarns.com/2015/02/10/how-to-install-and-use-watchman/)
+* Configure port for ember CLI - [Link](https://guides.emberjs.com/v2.16.0/configuring-ember/configuring-ember-cli/)
 
 ---
 ## Check node.js installed
@@ -61,7 +62,8 @@ module.exports = function(environment) {
   {
    ...
   "disableAnalytics": false,
-  "live-reload-port": 8081
+  "live-reload-port": 8081,
+  "port": 8080
 }
 ```
 ## Watchman
